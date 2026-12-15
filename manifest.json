@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.13.0/Sukdeok.exe\", \"notes\": \"첫 배포판이에요.\", \"sha256\": \"779c3dedfa362cc1a0286c428f66da73793b99474ec5d88f6ec7f3c33e216ef8\", \"size\": 116432537, \"version\": \"0.13.0\"}",
- "sig": "rBrjRDZElSuN5PfCluQDCgAb7f6l+txK3tRmisicZKaYl2dUUvkCoJvqydQ0+dvDUQnbnAUUOnmAHV7VyfR8Cg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.15.0/Sukdeok.exe\", \"notes\": \"월정액과 패스가 며칠 남았는지 보여 주고 알려 줘요. 아주르는 패스 화면을 열면 레벨까지 저절로 적혀요. 활약도를 다 못 채웠을 때도 60/100처럼 숫자가 보여요.\", \"sha256\": \"348729f50bd5051ee6bdde6c09eb572edaa62c016ea174992484664f7b0bfe97\", \"size\": 116438991, \"version\": \"0.15.0\"}",
+ "sig": "FYqIgzGbJlsmIXRgoDTHbvtF3uw2BbYLG/ri3c7cVcivijgjIpgRm4CsQ4OKqU6mJN/UX5ygFsbwliTTs70XCg=="
 }
