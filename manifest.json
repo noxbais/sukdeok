@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.15.0/Sukdeok.exe\", \"notes\": \"월정액과 패스가 며칠 남았는지 보여 주고 알려 줘요. 아주르는 패스 화면을 열면 레벨까지 저절로 적혀요. 활약도를 다 못 채웠을 때도 60/100처럼 숫자가 보여요.\", \"sha256\": \"348729f50bd5051ee6bdde6c09eb572edaa62c016ea174992484664f7b0bfe97\", \"size\": 116438991, \"version\": \"0.15.0\"}",
- "sig": "FYqIgzGbJlsmIXRgoDTHbvtF3uw2BbYLG/ri3c7cVcivijgjIpgRm4CsQ4OKqU6mJN/UX5ygFsbwliTTs70XCg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.15.1/Sukdeok.exe\", \"notes\": \"체크를 눌렀다가 끄면 자동 읽기가 멈추던 문제를 고쳤어요. 활약도가 안 뜨면 옆의 자동으로를 눌러 주세요.\", \"sha256\": \"4500c9778b860eb53c6aae5d18a725abb73f1a6fe09968ab95d8b795821a6b16\", \"size\": 116439589, \"version\": \"0.15.1\"}",
+ "sig": "UO/Km31TBoB9OWbWO+Gmt8CNRgytr4E17TTfCi8iv30w6xRIVCf7sxhRN+sgfKPc0MbExRf5TjX0lGbeFMzaBg=="
 }
