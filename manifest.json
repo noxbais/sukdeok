@@ -1,0 +1,4 @@
+{
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.13.0/Sukdeok.exe\", \"notes\": \"첫 배포판이에요.\", \"sha256\": \"779c3dedfa362cc1a0286c428f66da73793b99474ec5d88f6ec7f3c33e216ef8\", \"size\": 116432537, \"version\": \"0.13.0\"}",
+ "sig": "rBrjRDZElSuN5PfCluQDCgAb7f6l+txK3tRmisicZKaYl2dUUvkCoJvqydQ0+dvDUQnbnAUUOnmAHV7VyfR8Cg=="
+}
