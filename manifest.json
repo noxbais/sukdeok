@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.15.2/Sukdeok.exe\", \"notes\": \"아주르 활약도 40을 화면 크기에 따라 못 읽던 문제를 고쳤어요. 아주르 패스 일일 퀘스트는 목록에서 뺐어요.\", \"sha256\": \"3843ac339fa35c139ebe67f9cc3662f526905d5fb015bd12a69428ffa3e40535\", \"size\": 116438502, \"version\": \"0.15.2\"}",
- "sig": "rQYuC3NDHg2oDiKCWVj70fOzRdV/Bc8VwkHy1j0yxWMZFb1keqJBUAy+F8hF7oUnuGCbeacAzjOPpl14iW9eCQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.16.1/Sukdeok.exe\", \"notes\": \"16:10 화면 지원, 패스 레벨 더 읽기, 여러 게임의 남은 숙제 자동 읽기, 엔드필드 주간 업무, 문제 알릴 글 복사\", \"sha256\": \"d82747fddfd79579f10172c9a49eb3eea98d0b619aa4f86a1412e0832b991acd\", \"size\": 116452931, \"version\": \"0.16.1\"}",
+ "sig": "hQEKUDSRFq116kDUPl0OtT2ONtg/oFho51nzlCMMiJxlU34MB0JL/jN8WCi1RueJsyptZVduo62++VGuwiydAQ=="
 }
