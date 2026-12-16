@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.16.1/Sukdeok.exe\", \"notes\": \"16:10 화면 지원, 패스 레벨 더 읽기, 여러 게임의 남은 숙제 자동 읽기, 엔드필드 주간 업무, 문제 알릴 글 복사\", \"sha256\": \"d82747fddfd79579f10172c9a49eb3eea98d0b619aa4f86a1412e0832b991acd\", \"size\": 116452931, \"version\": \"0.16.1\"}",
- "sig": "hQEKUDSRFq116kDUPl0OtT2ONtg/oFho51nzlCMMiJxlU34MB0JL/jN8WCi1RueJsyptZVduo62++VGuwiydAQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.17.0/Sukdeok.exe\", \"notes\": \"잠깐 열었다 닫은 숙제 창도 바로 읽기, 붕스 전쟁의 여운 자동 읽기, 월정액 남은 날 읽기\", \"sha256\": \"9dae07d196de819ffc5de02feed959b39c518c397d1ffc4a3a5ae23002f7cf81\", \"size\": 116464757, \"version\": \"0.17.0\"}",
+ "sig": "hsJna4H1fCEC1fZoRF3XVUcZH4jiUp76u85+hqXr1qEYH2ZPZNDUhtMgstFGgyqgMWICvltXVLcCk2zC4oH8Ag=="
 }
