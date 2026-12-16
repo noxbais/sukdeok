@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.17.3/Sukdeok.exe\", \"notes\": \"젠존제 배터리·현상금·노토리우스·월정액 읽기, 실버 팰리스 썸네일, 앞자리가 빠진 것 같은 스태미나는 물어보기\", \"sha256\": \"6bb4bb3bb9797a66f8a9bef078a1cbbcf866e29ba7cefae2bd8eb4663fd4b52f\", \"size\": 116473739, \"version\": \"0.17.3\"}",
- "sig": "IPUa4kyiUE6t2t5WCoz4TCTQ2eCNAsfi0qbgZ5F9aHbN939U65S+2/f195kw9VohhuZIcaoJj3qtjXs7PlHpAQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.17.4/Sukdeok.exe\", \"notes\": \"게임을 못 찾으면 창을 직접 고르기, 클라우드판 젠존제 창 알아보기\", \"sha256\": \"38e363182a695c6b9cd5018451457f70fa6b4089caf43804af1a0975c710c73d\", \"size\": 116474110, \"version\": \"0.17.4\"}",
+ "sig": "BZGAD/bIHgOtAQxG/qZhGmKosY3UK1vrCIAyR9eQilg7PANGp+GH7iMm4l5/ZtBEJa+rrYfOLHuFnXJHSIQODg=="
 }
