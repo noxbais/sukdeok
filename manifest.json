@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.17.4/Sukdeok.exe\", \"notes\": \"게임을 못 찾으면 창을 직접 고르기, 클라우드판 젠존제 창 알아보기\", \"sha256\": \"38e363182a695c6b9cd5018451457f70fa6b4089caf43804af1a0975c710c73d\", \"size\": 116474110, \"version\": \"0.17.4\"}",
- "sig": "BZGAD/bIHgOtAQxG/qZhGmKosY3UK1vrCIAyR9eQilg7PANGp+GH7iMm4l5/ZtBEJa+rrYfOLHuFnXJHSIQODg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.17.5/Sukdeok.exe\", \"notes\": \"숙덕을 앞에 띄우면 바뀐 숫자를 더 빨리 적기\", \"sha256\": \"e64ec24c49d352677897a42cc1bb1c3e0ad3e87d46707f6357edda2ad7ac1df3\", \"size\": 116475326, \"version\": \"0.17.5\"}",
+ "sig": "t0ES73cG3je1SR1SS1ShZxhShPbOfUQI9K5JB82F6q5DstcawFgfbvuDVQ4kyAaWhppiAZdM55AiAkSPgkm9AA=="
 }
