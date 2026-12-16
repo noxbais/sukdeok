@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.17.1/Sukdeok.exe\", \"notes\": \"붕스 개척력 앞자리가 빠지던 문제 고침, 스태미나 아이콘을 선명한 그림으로\", \"sha256\": \"806e62f6d77d862735b3797c297f102d7574c458b999feefc5d67fa9323919c1\", \"size\": 116467513, \"version\": \"0.17.1\"}",
- "sig": "dZ5uTNWKxjvReAivNAx2AJ4K8S6TXLeIo+YkKbJSEmrvI+bm9aKG5yYbcXBvFy5N2E1AeWPvxyeRTXICAhbmBQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.17.2/Sukdeok.exe\", \"notes\": \"붕스 개척력을 어느 화면에서든 찾아 읽기, 앞자리 빠짐 막기\", \"sha256\": \"933991230f437c369a971b078b5a127b2a9fbbad01afbd3421b523956e7b5867\", \"size\": 116468393, \"version\": \"0.17.2\"}",
+ "sig": "uyMVOH917TVUKWRY74lN5VNEKL3Nyfu8ayOHGcAJk6dpw77ntoYU5vcWEZ7gCurKPWMT40jRVBnD+vIneuD8CA=="
 }
