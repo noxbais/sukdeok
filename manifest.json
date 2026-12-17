@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.18.2/Sukdeok.exe\", \"notes\": \"재화와 몇 뽑 가능한지 보여 주기(붕스·명조·엔드필드·실버 팰리스), 붕스 고난도 도전, 엔드필드 크레딧·주간 업무, 실버 팰리스 부동산 수익 넣음\", \"sha256\": \"b8bb41ff86dcbb2109a73ac0ea33e2b7f7e139159a8655a5929c1b29fe59e355\", \"size\": 116494220, \"version\": \"0.18.2\"}",
- "sig": "RWG6QOUyzpoCwsTOy0ALDexC4/cgoxQF56JhdhdaNunDB0QIwFrQzSPOLP6I/DawI/nV0iYcD5IjlAazMiH6Ag=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.1/Sukdeok.exe\", \"notes\": \"나머지 열네 게임에도 재화와 몇 뽑 가능한지 넣음(공개 영상 화면으로 맞춘 것이라 틀리면 화면을 찍어 알려 주세요), 명조 고난도 도전(종말 매트릭스·죽음의 노래와 바닷속 폐허·역경의 탑), 실버 팰리스 월정액 넣음\", \"sha256\": \"09727af3b0d88fd6d3f5b3029e933a77a3c2e1e50a0a7b3ac94b375940fea5b9\", \"size\": 116504679, \"version\": \"0.19.1\"}",
+ "sig": "kHiHfzMDwLYqxqj3EnpKBC4lVnSBi7RTXaIvDiP6Dt/Dtqk4OX/98+nz4Hob/QHlwCrlqWOeivrBi1/BDpMKBw=="
 }
