@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.1/Sukdeok.exe\", \"notes\": \"나머지 열네 게임에도 재화와 몇 뽑 가능한지 넣음(공개 영상 화면으로 맞춘 것이라 틀리면 화면을 찍어 알려 주세요), 명조 고난도 도전(종말 매트릭스·죽음의 노래와 바닷속 폐허·역경의 탑), 실버 팰리스 월정액 넣음\", \"sha256\": \"09727af3b0d88fd6d3f5b3029e933a77a3c2e1e50a0a7b3ac94b375940fea5b9\", \"size\": 116504679, \"version\": \"0.19.1\"}",
- "sig": "kHiHfzMDwLYqxqj3EnpKBC4lVnSBi7RTXaIvDiP6Dt/Dtqk4OX/98+nz4Hob/QHlwCrlqWOeivrBi1/BDpMKBw=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.2/Sukdeok.exe\", \"notes\": \"블루 아카이브 숙제 넷(카페 수익·스케줄·현상수배·학원교류회)과 패스 읽기, 트릭컬 숙제 많이 늘림, 젠레스 존 제로 고난도, 림버스 광기와 블루 아카이브 청휘석이 안 맞던 것 고침, 재화 그림 바꿈\", \"sha256\": \"0673f28183d1ffb40700fd0565b30f597b70f059bcfe5f8aadf7bc38cdef3bb1\", \"size\": 116513382, \"version\": \"0.19.2\"}",
+ "sig": "/7shLW/cioN5AAxEdYr/FIXTZ5pElxgXAvc+VR04Ffw1ozUlHth1cd2PWYCAdspTFhH4skXnjSGfwsrD9ds2Bg=="
 }
