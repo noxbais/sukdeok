@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.2/Sukdeok.exe\", \"notes\": \"블루 아카이브 숙제 넷(카페 수익·스케줄·현상수배·학원교류회)과 패스 읽기, 트릭컬 숙제 많이 늘림, 젠레스 존 제로 고난도, 림버스 광기와 블루 아카이브 청휘석이 안 맞던 것 고침, 재화 그림 바꿈\", \"sha256\": \"0673f28183d1ffb40700fd0565b30f597b70f059bcfe5f8aadf7bc38cdef3bb1\", \"size\": 116513382, \"version\": \"0.19.2\"}",
- "sig": "/7shLW/cioN5AAxEdYr/FIXTZ5pElxgXAvc+VR04Ffw1ozUlHth1cd2PWYCAdspTFhH4skXnjSGfwsrD9ds2Bg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.3/Sukdeok.exe\", \"notes\": \"고난도 도전을 처음부터 목록으로 보여 줘요. 아직 안 본 것은 화면을 보여 달라고 나오고, 다 한 것은 완료로 남고, 안 하는 것은 뺄 수 있어요. 젠레스 존 제로 강습전은 다른 창이 조금 겹쳐 있어도 읽어요.\", \"sha256\": \"e94dbf4e69654c3deee3643a7f77fab135437ecd7292436e7a1a39cf6f2e507b\", \"size\": 116516472, \"version\": \"0.19.3\"}",
+ "sig": "6mr8Dc+rg97Y+5lUHCR80TdAr55Bv/x/Ud510XJpIW5d7qv2C13I2c7Ugxwyc19HwEwqIZajxbUeQx0lfLuzBA=="
 }
