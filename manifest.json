@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.4/Sukdeok.exe\", \"notes\": \"빨리 읽기(젠존제 배터리 등), 니케 특수 모집 티켓·쥬얼·미션 CLEARED·요격전, 소전2 로비 스태미나, 림버스 패스 미션, 문제 알리기에 뽑기 재화\", \"sha256\": \"05bdca0bd43fde610181b7eafd1caeee5f3ee646b80470dc2b37be9788a56a02\", \"size\": 116537752, \"version\": \"0.19.4\"}",
- "sig": "bBvZUyhr+RNQcrFAkpDVvLwEafRUT8tL7u523MMzGaRF0hyK2zr2luUFLZZNjqEGjT0pqlWcrPfQY5992OmAAA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.5/Sukdeok.exe\", \"notes\": \"아주르 프로밀리아 패스가 며칠 남았는데도 오늘까지로 뜨던 것을 고쳤어요. 새 판에서 패스 화면을 한 번 열면 바로잡혀요.\", \"sha256\": \"7be7fabd59b510d414e82c921ae5a8141edd2e5ee206ce5dc5f040583fd4040f\", \"size\": 116537890, \"version\": \"0.19.5\"}",
+ "sig": "SIBxt3kKG0S26uDI4IA3qGM6Vj/+Me+c5STOJP6UZucPySz8B4uuRaCFhX5f6xR84cg7CaeACGvythctgpWkCA=="
 }
