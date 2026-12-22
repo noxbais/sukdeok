@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.3/Sukdeok.exe\", \"notes\": \"고난도 도전을 처음부터 목록으로 보여 줘요. 아직 안 본 것은 화면을 보여 달라고 나오고, 다 한 것은 완료로 남고, 안 하는 것은 뺄 수 있어요. 젠레스 존 제로 강습전은 다른 창이 조금 겹쳐 있어도 읽어요.\", \"sha256\": \"e94dbf4e69654c3deee3643a7f77fab135437ecd7292436e7a1a39cf6f2e507b\", \"size\": 116516472, \"version\": \"0.19.3\"}",
- "sig": "6mr8Dc+rg97Y+5lUHCR80TdAr55Bv/x/Ud510XJpIW5d7qv2C13I2c7Ugxwyc19HwEwqIZajxbUeQx0lfLuzBA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.4/Sukdeok.exe\", \"notes\": \"빨리 읽기(젠존제 배터리 등), 니케 특수 모집 티켓·쥬얼·미션 CLEARED·요격전, 소전2 로비 스태미나, 림버스 패스 미션, 문제 알리기에 뽑기 재화\", \"sha256\": \"05bdca0bd43fde610181b7eafd1caeee5f3ee646b80470dc2b37be9788a56a02\", \"size\": 116537752, \"version\": \"0.19.4\"}",
+ "sig": "bBvZUyhr+RNQcrFAkpDVvLwEafRUT8tL7u523MMzGaRF0hyK2zr2luUFLZZNjqEGjT0pqlWcrPfQY5992OmAAA=="
 }
