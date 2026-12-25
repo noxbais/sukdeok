@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.6/Sukdeok.exe\", \"notes\": \"실버 팰리스 주간 숙제 두 가지를 넣었어요. 힐베르트 호텔 주간 보상은 호텔 첫 화면을 열면 점수가 적히고, 주간 보스는 입장 화면을 열면 받은 횟수가 적혀요. 세 번 다 받은 뒤에는 입장 화면을 한 번 더 열어야 완료로 바뀌어요. 잘 안 읽히면 설정의 문제 알리기로 알려 주세요.\", \"sha256\": \"1b87190117dd233d2955e3875e1963810b94689378d23f40e3cb18cd5510bfd0\", \"size\": 116540071, \"version\": \"0.19.6\"}",
- "sig": "/MM//P+Knyit9x0XMGKNupaHGDOlg+bNyYYiZfRf23Ow8jsYr1F2zK8V5Wt+ToEjIDcMFIxjatBQzwnIAVbRBg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.7/Sukdeok.exe\", \"notes\": \"재화나 뽑기 티켓이 0일 때 예전 숫자가 그대로 남던 문제를 고쳤어요. 명조, 붕괴: 스타레일, 엔드필드, 실버 팰리스, 리버스: 1999, 림버스 컴퍼니에 적용돼요. 뽑기 화면(림버스는 로비)을 2~3초 열어 두면 0으로 바뀌어요. 그래도 안 바뀌면 설정의 문제 알리기로 알려 주세요.\", \"sha256\": \"ea36d774ffd25f48be6442f7dfe119758c34bd007df18e8aaea6ad65b950f06a\", \"size\": 116540150, \"version\": \"0.19.7\"}",
+ "sig": "gowT0tzUrZXEaYgTSDkxvrsma+ivz2EDidA5nGKmd3FfNFx0159QkKrMlwUXFo1KbEiEp7gqlq2shGHLjQkBBg=="
 }
