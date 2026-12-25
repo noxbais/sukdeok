@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.5/Sukdeok.exe\", \"notes\": \"아주르 프로밀리아 패스가 며칠 남았는데도 오늘까지로 뜨던 것을 고쳤어요. 새 판에서 패스 화면을 한 번 열면 바로잡혀요.\", \"sha256\": \"7be7fabd59b510d414e82c921ae5a8141edd2e5ee206ce5dc5f040583fd4040f\", \"size\": 116537890, \"version\": \"0.19.5\"}",
- "sig": "SIBxt3kKG0S26uDI4IA3qGM6Vj/+Me+c5STOJP6UZucPySz8B4uuRaCFhX5f6xR84cg7CaeACGvythctgpWkCA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/sukdeok/releases/download/v0.19.6/Sukdeok.exe\", \"notes\": \"실버 팰리스 주간 숙제 두 가지를 넣었어요. 힐베르트 호텔 주간 보상은 호텔 첫 화면을 열면 점수가 적히고, 주간 보스는 입장 화면을 열면 받은 횟수가 적혀요. 세 번 다 받은 뒤에는 입장 화면을 한 번 더 열어야 완료로 바뀌어요. 잘 안 읽히면 설정의 문제 알리기로 알려 주세요.\", \"sha256\": \"1b87190117dd233d2955e3875e1963810b94689378d23f40e3cb18cd5510bfd0\", \"size\": 116540071, \"version\": \"0.19.6\"}",
+ "sig": "/MM//P+Knyit9x0XMGKNupaHGDOlg+bNyYYiZfRf23Ow8jsYr1F2zK8V5Wt+ToEjIDcMFIxjatBQzwnIAVbRBg=="
 }
